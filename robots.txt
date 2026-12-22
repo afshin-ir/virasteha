@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afshin-ir.github.io/virasteha/sitemap.xml
