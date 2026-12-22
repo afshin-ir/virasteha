@@ -1,0 +1,4 @@
+url: "https://afshin-ir.github.io"
+baseurl: "/virasteha"
+plugins:
+  - jekyll-sitemap
